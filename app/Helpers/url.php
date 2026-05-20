@@ -13,13 +13,13 @@ function url(string $path = null): string
 
 function redirect(string $path): void
 {
-    header("Location: " . url($path));
+    header('Location: ' . url($path));
     exit;
 }
 
 function assets(string $path = null): string
 {
-    $base = APP_URL . "/public/assets";
+    $base = APP_URL . '/public';
 
     if ($path) {
         return $base . '/' . ltrim($path, '/');

@@ -44,7 +44,7 @@ services:
       MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-root}
       MYSQL_DATABASE: ${DB_DATABASE:-projeto}
     ports:
-      - "3306:3306"
+      - "3304:3306"
     volumes:
       - pedroleandro_db_data:/var/lib/mysql
     networks:
