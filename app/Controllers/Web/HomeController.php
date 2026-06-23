@@ -14,7 +14,7 @@ class HomeController extends Controller
     public function index(): void
     {
         echo $this->view->render('home', [
-            'title' => 'Pedro Leandro — Professor & Desenvolvedor Web',
+            'title' => 'Pedro Leandro — Desenvolvedor Web',
         ]);
     }
 }
