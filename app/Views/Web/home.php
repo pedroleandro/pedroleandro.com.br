@@ -10,34 +10,7 @@
 </head>
 <body class="bg-black text-white overflow-x-hidden">
 
-<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
-    <nav class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
-
-        <a href="<?= url('/') ?>"
-           class="text-white font-semibold text-lg tracking-wide hover:opacity-75 transition-opacity">
-            Pedro Leandro
-        </a>
-
-        <ul class="flex items-center gap-2 list-none">
-            <li><a href="<?= url('/') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Home</a>
-            </li>
-            <li><a href="<?= url('/sobre') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Sobre</a>
-            </li>
-            <li><a href="<?= url('/projetos') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Projetos</a>
-            </li>
-            <li><a href="<?= url('/experiencias') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Experiências</a>
-            </li>
-            <li><a href="<?= url('/contato') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Contato</a>
-            </li>
-        </ul>
-
-    </nav>
-</header>
+<?php include __DIR__ . '/../partials/nav.php'; ?>
 
 <main id="main-content">
 
