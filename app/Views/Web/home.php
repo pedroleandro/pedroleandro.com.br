@@ -23,16 +23,16 @@
                    class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Home</a>
             </li>
             <li><a href="<?= url('/sobre') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">About</a>
+                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Sobre</a>
             </li>
             <li><a href="<?= url('/projetos') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Projects</a>
+                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Projetos</a>
             </li>
             <li><a href="<?= url('/experiencias') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Experience</a>
+                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Experiências</a>
             </li>
             <li><a href="<?= url('/contato') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Contact</a>
+                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors duration-150">Contato</a>
             </li>
         </ul>
 
