@@ -14,7 +14,8 @@ class PageController extends Controller
     public function about(): void
     {
         echo $this->view->render('about', [
-            'title' => 'Pedro Leandro — Sobre',
+            'title'       => 'About — Pedro Leandro',
+            'currentPath' => '/sobre',
         ]);
     }
 }
