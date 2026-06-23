@@ -10,31 +10,7 @@
 </head>
 <body class="bg-black text-white">
 
-<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm">
-    <nav class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
-
-        <a href="<?= url('/') ?>"
-           class="text-white font-semibold text-lg tracking-wide hover:opacity-75 transition-opacity">
-            Pedro Leandro
-        </a>
-
-        <ul class="flex items-center gap-2 list-none">
-            <li><a href="<?= url('/') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors">Home</a></li>
-            <li><a href="<?= url('/sobre') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors" aria-current="page">Sobre</a>
-            </li>
-            <li><a href="<?= url('/projetos') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors">Projetos</a></li>
-            <li><a href="<?= url('/experiencias') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors">Experiências</a>
-            </li>
-            <li><a href="<?= url('/contato') ?>"
-                   class="px-3 py-2 rounded text-white text-sm hover:bg-white/10 transition-colors">Contato</a></li>
-        </ul>
-
-    </nav>
-</header>
+<?php include __DIR__ . '/../partials/nav.php'; ?>
 
 <div class="slides-wrapper" id="slides">
 
